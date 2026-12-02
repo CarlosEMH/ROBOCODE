@@ -1,0 +1,17 @@
+// Level 1: move forward three cells, turn right, then move two cells.
+int steps;
+steps = 0;
+
+while (steps < 3) {
+    move();
+    steps = steps + 1;
+}
+
+turn_right();
+steps = 0;
+while (steps < 2) {
+    move();
+    steps = steps + 1;
+}
+
+print(steps);

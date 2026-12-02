@@ -1,0 +1,4 @@
+// Basic test 3: parentheses, division, and unary minus.
+int result;
+result = (18 - 6) / 3;
+print(-result);

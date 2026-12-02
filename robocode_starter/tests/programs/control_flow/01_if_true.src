@@ -1,0 +1,6 @@
+// Control-flow test 1: execute an if branch.
+int score;
+score = 9;
+if (score >= 5) {
+    print(1);
+}

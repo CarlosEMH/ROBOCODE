@@ -1,0 +1,10 @@
+// Integration test 1: compile, generate TAC, execute two moves and a turn.
+int steps;
+steps = 0;
+while (steps < 2) {
+    move();
+    steps = steps + 1;
+}
+turn_right();
+move();
+print(steps);

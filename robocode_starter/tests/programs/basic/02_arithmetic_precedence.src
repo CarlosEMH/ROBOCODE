@@ -1,0 +1,4 @@
+// Basic test 2: multiplication has higher precedence than addition.
+int total;
+total = 10 + 2 * 3;
+print(total);

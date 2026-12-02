@@ -1,0 +1,9 @@
+// Level 2: move north, travel east, then move north to the goal.
+move();
+move();
+turn_right();
+move();
+move();
+turn_left();
+move();
+print(2);

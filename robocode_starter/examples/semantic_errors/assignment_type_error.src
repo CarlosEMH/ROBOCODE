@@ -1,0 +1,3 @@
+// Expected: semantic error because an integer variable receives a Boolean.
+int steps;
+steps = true;

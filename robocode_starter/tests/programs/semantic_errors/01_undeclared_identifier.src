@@ -1,0 +1,3 @@
+// Semantic error test 1: distance is used without a declaration.
+int steps;
+steps = distance + 1;

@@ -1,0 +1,22 @@
+// Integration test 2: loops, conditionals, scope shadowing, and robot actions.
+int steps;
+bool turn;
+steps = 0;
+turn = true;
+while (steps < 2) {
+    if (turn) {
+        move();
+    } else {
+        turn_right();
+    }
+    steps = steps + 1;
+}
+{
+    bool turn;
+    turn = false;
+    if (!turn) {
+        turn_right();
+    }
+}
+move();
+print(steps);

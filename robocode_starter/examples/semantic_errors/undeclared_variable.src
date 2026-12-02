@@ -1,0 +1,3 @@
+// Expected: semantic error because 'distance' has not been declared.
+int steps;
+steps = distance + 1;

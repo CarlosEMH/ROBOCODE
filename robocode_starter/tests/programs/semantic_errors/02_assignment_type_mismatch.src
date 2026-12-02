@@ -1,0 +1,3 @@
+// Semantic error test 2: a Boolean is assigned to an integer variable.
+int steps;
+steps = true;

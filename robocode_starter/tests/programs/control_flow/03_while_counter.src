@@ -1,0 +1,7 @@
+// Control-flow test 3: repeat a counter loop.
+int index;
+index = 0;
+while (index < 3) {
+    print(index);
+    index = index + 1;
+}

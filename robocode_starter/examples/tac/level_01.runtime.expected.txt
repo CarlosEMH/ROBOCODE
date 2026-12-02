@@ -1,0 +1,9 @@
+=== TAC EXECUTION RESULT ===
+Program output:
+  2
+Instructions executed: 55
+Robot position: x=2, y=-3
+Robot direction: EAST
+Robot actions: 6
+Variables:
+  steps = 2

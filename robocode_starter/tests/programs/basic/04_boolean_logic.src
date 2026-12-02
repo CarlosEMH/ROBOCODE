@@ -1,0 +1,6 @@
+// Basic test 4: Boolean declarations and logical operators.
+bool ready;
+bool blocked;
+ready = true;
+blocked = !false && ready;
+print(blocked);

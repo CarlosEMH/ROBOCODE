@@ -1,0 +1,17 @@
+// Level 3: use loops to travel north and then east.
+int steps;
+steps = 0;
+
+while (steps < 4) {
+    move();
+    steps = steps + 1;
+}
+
+turn_right();
+steps = 0;
+while (steps < 3) {
+    move();
+    steps = steps + 1;
+}
+
+print(steps);

@@ -1,0 +1,4 @@
+// Basic test 1: declarations and assignments.
+int count;
+count = 7;
+print(count);

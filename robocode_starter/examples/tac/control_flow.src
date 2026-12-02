@@ -1,0 +1,19 @@
+// if/else, while, logical operators, and robot instructions.
+int steps;
+bool can_move;
+
+steps = 0;
+can_move = true;
+
+while (steps < 3 && can_move) {
+    move();
+    steps = steps + 1;
+}
+
+if (steps == 3) {
+    turn_right();
+} else {
+    turn_left();
+}
+
+print(steps);

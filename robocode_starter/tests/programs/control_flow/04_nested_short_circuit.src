@@ -1,0 +1,14 @@
+// Control-flow test 4: a loop with short-circuit logic and nested if/else.
+int step;
+bool active;
+step = 0;
+active = true;
+while (step < 4 && active) {
+    if (step == 2) {
+        active = false;
+    } else {
+        move();
+    }
+    step = step + 1;
+}
+print(step);

@@ -1,0 +1,8 @@
+// Arithmetic, operator precedence, assignments, and output.
+int total;
+int factor;
+
+total = 10 + 2 * 3;
+factor = (total - 4) / 2;
+print(total);
+print(factor);

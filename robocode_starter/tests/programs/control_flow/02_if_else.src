@@ -1,0 +1,8 @@
+// Control-flow test 2: execute the else branch.
+bool door_open;
+door_open = false;
+if (door_open) {
+    print(1);
+} else {
+    print(0);
+}
