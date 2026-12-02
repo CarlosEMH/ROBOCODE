@@ -2,7 +2,6 @@
 
 ROBOCODE is an educational compiler project built around **MiniBot**, a small imperative language whose robot commands control a logical robot state. A Tkinter game displays that state in a graphical 2D grid puzzle.
 
-![ROBOCODE game preview](docs/game-preview.png)
 
 This version contains the complete compiler pipeline and a graphical game:
 
